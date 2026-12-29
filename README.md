@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/jainkavya738/DSA-check/tree/master/0283-move-zeroes) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/jainkavya738/DSA-check/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0403-frog-jump](https://github.com/jainkavya738/DSA-check/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/jainkavya738/DSA-check/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/jainkavya738/DSA-check/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/jainkavya738/DSA-check/tree/master/0455-assign-cookies) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/jainkavya738/DSA-check/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/jainkavya738/DSA-check/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/jainkavya738/DSA-check/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0403-frog-jump](https://github.com/jainkavya738/DSA-check/tree/master/0403-frog-jump) |
+| [0416-partition-equal-subset-sum](https://github.com/jainkavya738/DSA-check/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/jainkavya738/DSA-check/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/jainkavya738/DSA-check/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/jainkavya738/DSA-check/tree/master/0746-min-cost-climbing-stairs) |
@@ -297,4 +299,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/jainkavya738/DSA-check/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/jainkavya738/DSA-check/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/jainkavya738/DSA-check/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
